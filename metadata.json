@@ -1,0 +1,6 @@
+{
+  "name": "منشی هوشمند",
+  "description": "اپلیکیشن نسخه مدیر قالیشویی جهت ثبت سفارش با نقشه نشان، مدیریت جمع‌آوری و توزیع برای رانندگان و تسویه‌حساب با سفیران متصل به پنل Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
